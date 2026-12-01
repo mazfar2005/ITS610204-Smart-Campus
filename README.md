@@ -19,7 +19,7 @@ The **Student-Lecturer Consultation System** is an automated web and mobile solu
 | **Member 1 (Lead)** | *[Student ID]* | Requirements & Planning | Requirements Engineering & Scope Management |
 | **Member 2 Faiaz Ahmed** | *[0389505]* | Use Cases & UML Modeling | Consultation Request & Booking Lifecycle |
 | **Member 3** | *[Student ID]* | Architecture & UI/UX Design | Component Architecture & Interface Mockups |
-| **Member 4** | *[Student ID]* | Prototype Implementation | Core Backend API & State Machine |
+| **Member 4 Kok Siong Jet** | *[0398373]* | Prototype Implementation | Core Backend API & State Machine |
 | **Member 5** | *[Student ID]* | Testing & Traceability | Verification Test Cases & Traceability Matrix |
 
 ---
